@@ -1,0 +1,26 @@
+
+.testimonial-card {
+    width: 450px;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.testimonial-card img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.testimonial-card blockquote p {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+.testimonial-author {
+    font-weight: bold;
+}
